@@ -1,23 +1,28 @@
-# RoDesigner MCP server: effects, UI and icons for Roblox games
+# RoDesigner MCP server: 3D models, effects, UI and store images for Roblox games
 
 [![RoDesigner: Roblox design, built by your AI agent](https://rodesigner.com/rodesigner/og-v2.png)](https://rodesigner.com/?utm_source=rodesigner-mcp&utm_medium=readme&utm_campaign=github)
 
-[RoDesigner](https://rodesigner.com/?utm_source=rodesigner-mcp&utm_medium=readme&utm_campaign=github) is an MCP server for designing Roblox games with an AI agent. Connect it to Claude Code, Claude Desktop, Codex or Cursor. Your agent can then build skill effects (VFX) and game UI in Roblox Studio, and make icons, store thumbnails and loading screens that match your game.
+[RoDesigner](https://rodesigner.com/?utm_source=rodesigner-mcp&utm_medium=readme&utm_campaign=github) is an MCP server for designing Roblox games with an AI agent. Connect it to Claude Code, Claude Desktop, Codex or Cursor. Your agent can then make 3D creatures that move, build skill effects (VFX) and game UI in Roblox Studio, and draw icons, store thumbnails and loading screens that match your game.
 
-Use it next to Roblox Studio's built-in MCP server. Studio's server lets the agent edit, run and test your place. RoDesigner adds the design side: ready-made effects, layout and text rules, a UI linter for phones, tablets and desktop, reference screens from real Roblox games, and image generation.
+Use it next to Roblox Studio's built-in MCP server. Studio's server lets the agent edit, run and test your place. RoDesigner adds the design side: concepts and build requests for 3D models, rigs and motion, ready-made effects, a UI linter for phones, tablets and desktop, references from real Roblox games, and image generation.
 
 RoDesigner is a hosted server, so there is nothing to run yourself. This repository holds the setup guide, not the source code.
 
 ## What your agent can do with it
 
-| Job | What RoDesigner gives your agent | Main tools |
+Seven features, one tool each:
+
+| Feature | What RoDesigner gives your agent | Tool |
 |---|---|---|
-| Skill effects (VFX) | Ready-made skills to add to your game, and a guide for building new ones: wind-up, hit and afterglow | `write_effect_request`, `find_effects`, `get_effect` |
-| Game UI (HUD, shop, inventory) | Sizes, spacing and text rules for each screen size, and a tested kit for windows and panels | `design_guide`, `get_kit_pack` |
-| UI checks | A linter that checks each screen on a phone, a notched phone, a tablet and a desktop: tap areas, text sizes and safe areas | `submit_lint_results`, `get_check_summary` |
-| References | Screens with measured layouts, 3D worlds and short motion clips to learn from | `find_references`, `find_world_references`, `find_motion_references` |
-| Icons and store art | Game icons, thumbnails, logos, loading screens, and HUD and item icons in one style | `generate_game_asset` |
-| 3D asset packs | Animals, eggs and seasonal sets that your agent can place in your game | `list_kit_packs`, `get_kit_pack` |
+| 3D model | Concept images to pick from, then a request it follows to build the model in Blender. Single objects also as a GLB file | `make_3d_model` |
+| Rigging | Where the joints go in the model it built, what each one moves, and poses to test | `rig_3d_model` |
+| Motion | Key poses and timing for walks, attacks and reactions, and short clips from real games to learn from | `make_motion` |
+| Effects (VFX) | A full effect request from a skill in your own words, and finished skills to add to your game | `make_effect` |
+| UI | Reference screens with measured layouts, icon sheets, and a linter that checks each screen on a phone, a notched phone, a tablet and a desktop | `make_ui` |
+| Store images | Game icons, thumbnails, logos, loading screens and update banners in one style | `make_store_art` |
+| Map | 3D world references to build an area from, and scene concepts in your style | `make_map` |
+
+The other tools serve all seven: `project` (your game's brief and style), `design_guide` (layout, text, motion and effects rules), `get_kit_pack` (the UI linter, the effects kit and 3D asset packs), `prepare_image_upload`, `get_task` and `get_credits`.
 
 Short clips of the results are on the [How it works](https://rodesigner.com/how-it-works?utm_source=rodesigner-mcp&utm_medium=readme&utm_campaign=github) page. Your client shows every tool once you connect, and the full list is also on [Glama](https://glama.ai/mcp/connectors/com.rodesigner/rodesigner).
 
@@ -95,7 +100,7 @@ Charge beam, sword draw, freeze and shatter, and black hole work the same way. A
 
 - **Free:** the design guides, searching references and effects, sending lint results, and a dry run that shows the cost of a generation.
 - **5 credits the first time, then 1 credit:** a kit pack (the UI linter and the effects kit included), a skill effect, a motion clip, and, per project, opening a reference or comparing a layout.
-- **Uses credits per generation:** images and 3D models, and adding an update banner to store art.
+- **Uses credits per generation:** images, 3D models, the written requests for models, rigs, motion and effects, and adding an update banner to store art.
 - **3D asset packs:** the Egg asset pack is 10 credits the first time, then 1 credit. The others, Premium eggs included, are a one-time purchase.
 
 New accounts start with free credits. Current prices are on the [pricing page](https://rodesigner.com/pricing?utm_source=rodesigner-mcp&utm_medium=readme&utm_campaign=github).
