@@ -59,7 +59,9 @@ In **Cursor Settings > MCP**, click **Authenticate** next to rodesigner and sign
 
 **Claude Desktop**
 
-Open **Customize > Connectors** and click **+ Add > Add custom connector**. Name it RoDesigner and paste this URL:
+[Add RoDesigner to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=RoDesigner&connectorUrl=https%3A%2F%2Frodesigner.com%2Fapi%2Fmcp): Claude opens with the name and URL filled in. Click **Add**.
+
+Or by hand: open **Customize > Connectors** and click **+ Add > Add custom connector**. Name it RoDesigner and paste this URL:
 
 ```text
 https://rodesigner.com/api/mcp
@@ -84,16 +86,17 @@ Use RoDesigner for my Roblox game: list my game projects (or ask me about the ga
 To add a ready-made skill effect:
 
 ```text
-Add RoDesigner's free giant bite skill to my game.
+Add RoDesigner's giant bite skill to my game.
 ```
 
-Charge beam, sword draw, freeze and shatter, and black hole are also free right now.
+Charge beam, sword draw, freeze and shatter, and black hole work the same way. A skill is 5 credits the first time and 1 credit again.
 
 ## What is free and what uses credits
 
-- **Free right now:** the design guides, the UI linter, the effects kit and searching references.
-- **Uses credits:** generating images and 3D models, adding an update banner to store art, and opening a reference image for the first time in a project.
-- **3D asset packs:** the Egg asset pack is free with an account right now. The others, Premium eggs included, are a one-time purchase.
+- **Free:** the design guides, searching references and effects, sending lint results, and a dry run that shows the cost of a generation.
+- **5 credits the first time, then 1 credit:** a kit pack (the UI linter and the effects kit included), a skill effect, a motion clip, and, per project, opening a reference or comparing a layout.
+- **Uses credits per generation:** images and 3D models, and adding an update banner to store art.
+- **3D asset packs:** the Egg asset pack is 10 credits the first time, then 1 credit. The others, Premium eggs included, are a one-time purchase.
 
 New accounts start with free credits. Current prices are on the [pricing page](https://rodesigner.com/pricing?utm_source=rodesigner-mcp&utm_medium=readme&utm_campaign=github).
 
